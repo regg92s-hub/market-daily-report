@@ -1,4 +1,4 @@
-# Daglig rapport – 2026-12-09T03:55:47.196516+01:00
+# Daglig rapport – 2026-12-09T04:57:14.956662+01:00
 
 ## Manglet/feilet
 
@@ -10,7 +10,7 @@
 | HYG | High Yield | 0. Renter & Valuta | % | % | 59.08 | 
 | UUP | DXY | 0. Renter & Valuta | % | % | 71.02 | 
 | FXE | EUR/USD | 0. Renter & Valuta | % | % | 42.79 | 
-| CEW | EM Currencies | 0. Renter & Valuta | % | % | 61.21 | 
+| CEW | EM Currencies | 0. Renter & Valuta | % | % | 61.27 | 
 | SPY | S&P 500 | 1. Aksjer | % | % | 64.0 | 
 | QQQ | Nasdaq-100 | 1. Aksjer | % | % | 56.45 | 
 | IWM | Russell 2000 | 1. Aksjer | % | % | 58.37 | 
@@ -37,5 +37,5 @@
 | PPLT | Platina | 4. Edelmetaller | % | % | 45.28 | 
 | PALL | Palladium | 4. Edelmetaller | % | % | 39.73 | 
 | URA | Uranium ETF | 5. Uranium & Energiomstilling | % | % | 42.98 | 
-| BTC | BTC | 6. Crypto | % | % | 38.33 | 
-| ETHA | ETH | 6. Crypto | % | % | 40.51 | 
+| BTC | BTC | 6. Crypto | % | % | 38.43 | 
+| ETHA | ETH | 6. Crypto | % | % | 40.56 | 
