@@ -1,12 +1,12 @@
-## Ukentlig Portfolio-Brief - 15. December 2026
+## Ukentlig Portfolio-Brief - 16. December 2026
 
 ### Sektorscore
 
 | Sektor | Score | Signal | n |
 |---|---:|---|---:|
 | Crypto | 67.0 | Noytral | 2 |
-| Aksjer | 57.9 | Noytral | 7 |
 | Edelmetaller | 57.4 | Noytral | 8 |
+| Aksjer | 57.3 | Noytral | 7 |
 | Rawarer | 55.6 | Noytral | 8 |
 | Tech | 48.0 | Avvent | 3 |
 
@@ -22,13 +22,13 @@ _Trend OK men ikke ideal entry._
 
 | Instrument | Score | D-RSI | W-RSI | M-RSI | Dist 3yr | Dist 36W |
 |---|---:|---:|---:|---:|---:|---:|
-| BTC | **69** | 28.8 | 26.5 | 37.7 | -43.2% | -35.4% |
+| BTC | **69** | 28.0 | 26.1 | 37.5 | -44.2% | -36.6% |
 | EM Currencies | **68** | 37.3 | 39.7 | 58.4 | 6.2% | -2.2% |
 | Robotics/AI | **68** | 41.8 | 36.1 | 41.6 | -11.0% | -16.7% |
 | High Yield | **67** | 44.1 | 41.9 | 60.9 | 4.9% | -1.3% |
 | Platina | **67** | 35.8 | 31.5 | 43.3 | -6.1% | -24.7% |
 | Agri/mat | **66** | 35.9 | 39.5 | 51.6 | 3.8% | -5.0% |
-| ETH | **65** | 31.7 | 29.7 | 40.3 | -49.5% | -32.6% |
+| ETH | **65** | 31.7 | 29.6 | 40.3 | -49.6% | -32.7% |
 | Palladium | **61** | 37.6 | 31.0 | 37.5 | -24.4% | -28.2% |
 | Russell 2000 | **60** | 36.2 | 40.6 | 54.2 | 11.9% | -8.0% |
 | MSCI EM | **60** | 40.4 | 39.1 | 51.7 | 13.3% | -12.1% |
@@ -52,10 +52,10 @@ _Stretched eller svak momentum._
 | Instrument | Score | D-RSI | W-RSI | M-RSI | Dist 3yr | Dist 36W |
 |---|---:|---:|---:|---:|---:|---:|
 | Gull miners | **54** | 43.3 | 44.2 | 52.6 | 27.4% | -11.1% |
-| STOXX Europe 600 | **52** | 40.1 | 49.3 | 66.4 | 17.2% | -0.1% |
 | Junior gull | **52** | 43.1 | 42.5 | 50.4 | 21.2% | -16.5% |
 | Solv miners | **51** | 42.8 | 41.6 | 50.2 | 21.6% | -18.3% |
 | Semiconductors | **50** | 42.2 | 39.2 | 51.8 | 27.9% | -23.4% |
+| STOXX Europe 600 | **48** | 45.4 | 52.0 | 69.1 | 18.6% | 1.1% |
 | Naturgass | **48** | 59.0 | 53.0 | 42.2 | -23.6% | 3.7% |
 | Olje (WTI) | **45** | 35.7 | 45.5 | 57.2 | 43.8% | -4.7% |
 | DXY | **43** | 72.9 | 81.7 | 72.7 | 11.2% | 6.3% |
