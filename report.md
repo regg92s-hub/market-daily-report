@@ -1,4 +1,4 @@
-# Daglig rapport – 2026-12-18T22:19:32.608674+01:00
+# Daglig rapport – 2026-12-18T23:29:37.541400+01:00
 
 ## Manglet/feilet
 
@@ -10,10 +10,10 @@
 | HYG | High Yield | 0. Renter & Valuta | % | % | 60.5 | 
 | UUP | DXY | 0. Renter & Valuta | % | % | 73.48 | 
 | FXE | EUR/USD | 0. Renter & Valuta | % | % | 39.72 | 
-| CEW | EM Currencies | 0. Renter & Valuta | % | % | 60.91 | 
+| CEW | EM Currencies | 0. Renter & Valuta | % | % | 60.15 | 
 | SPY | S&P 500 | 1. Aksjer | % | % | 64.85 | 
 | QQQ | Nasdaq-100 | 1. Aksjer | % | % | 59.92 | 
-| IWM | Russell 2000 | 1. Aksjer | % | % | 57.16 | 
+| IWM | Russell 2000 | 1. Aksjer | % | % | 57.17 | 
 | ACWI | ACWI | 1. Aksjer | % | % | 62.51 | 
 | EXSA | STOXX Europe 600 | 1. Aksjer | % | % | 69.69 | 
 | EEM | MSCI EM | 1. Aksjer | % | % | 53.76 | 
@@ -25,17 +25,17 @@
 | USO | Olje (WTI) | 3. Råvarer | % | % | 59.68 | 
 | UNG | Naturgass | 3. Råvarer | % | % | 40.41 | 
 | COPX | Kobber miners | 3. Råvarer | % | % | 48.08 | 
-| XME | Metals/Mining | 3. Råvarer | % | % | 47.95 | 
-| XLE | Energy | 3. Råvarer | % | % | 59.02 | 
+| XME | Metals/Mining | 3. Råvarer | % | % | 47.93 | 
+| XLE | Energy | 3. Råvarer | % | % | 58.99 | 
 | DBA | Agri/mat | 3. Råvarer | % | % | 52.43 | 
-| GLD | Gull | 4. Edelmetaller | % | % | 48.33 | 
+| GLD | Gull | 4. Edelmetaller | % | % | 48.31 | 
 | SLV | Solv | 4. Edelmetaller | % | % | 44.01 | 
 | GDX | Gull miners | 4. Edelmetaller | % | % | 53.26 | 
 | GDXJ | Junior gull | 4. Edelmetaller | % | % | 51.02 | 
 | SIL | Solv miners | 4. Edelmetaller | % | % | 50.77 | 
-| SILJ | Junior solv | 4. Edelmetaller | % | % | 48.98 | 
+| SILJ | Junior solv | 4. Edelmetaller | % | % | 48.96 | 
 | PPLT | Platina | 4. Edelmetaller | % | % | 44.43 | 
 | PALL | Palladium | 4. Edelmetaller | % | % | 38.81 | 
 | URA | Uranium ETF | 5. Uranium & Energiomstilling | % | % | 43.49 | 
-| BTC | BTC | 6. Crypto | % | % | 37.85 | 
-| ETHA | ETH | 6. Crypto | % | % | 41.1 | 
+| BTC | BTC | 6. Crypto | % | % | 37.92 | 
+| ETHA | ETH | 6. Crypto | % | % | 41.27 | 
