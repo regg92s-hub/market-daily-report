@@ -1,4 +1,4 @@
-# Daglig rapport – 2026-12-19T21:34:59.903137+01:00
+# Daglig rapport – 2026-12-19T22:45:23.620180+01:00
 
 ## Manglet/feilet
 
@@ -37,5 +37,5 @@
 | PPLT | Platina | 4. Edelmetaller | % | % | 44.43 | 
 | PALL | Palladium | 4. Edelmetaller | % | % | 38.81 | 
 | URA | Uranium ETF | 5. Uranium & Energiomstilling | % | % | 43.49 | 
-| BTC | BTC | 6. Crypto | % | % | 38.31 | 
-| ETHA | ETH | 6. Crypto | % | % | 41.51 | 
+| BTC | BTC | 6. Crypto | % | % | 38.38 | 
+| ETHA | ETH | 6. Crypto | % | % | 41.63 | 
