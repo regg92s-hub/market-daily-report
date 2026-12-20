@@ -4,7 +4,7 @@
 
 | Sektor | Score | Signal | n |
 |---|---:|---|---:|
-| Crypto | 68.5 | Noytral | 2 |
+| Crypto | 68.0 | Noytral | 2 |
 | Edelmetaller | 57.1 | Noytral | 8 |
 | Rawarer | 55.1 | Noytral | 8 |
 | Aksjer | 55.0 | Noytral | 7 |
@@ -23,8 +23,8 @@ _Trend OK men ikke ideal entry._
 | Instrument | Score | D-RSI | W-RSI | M-RSI | Dist 3yr | Dist 36W |
 |---|---:|---:|---:|---:|---:|---:|
 | Robotics/AI | **70** | 53.6 | 42.3 | 44.4 | -6.0% | -12.1% |
-| ETH | **69** | 49.3 | 34.8 | 41.5 | -43.7% | -24.1% |
-| BTC | **68** | 37.2 | 28.3 | 38.2 | -41.3% | -32.4% |
+| BTC | **68** | 36.5 | 27.8 | 38.1 | -41.7% | -32.9% |
+| ETH | **68** | 48.4 | 34.3 | 41.4 | -44.1% | -24.7% |
 | EM Currencies | **67** | 45.6 | 42.0 | 60.2 | 6.7% | -1.7% |
 | Platina | **67** | 43.7 | 33.9 | 44.4 | -2.9% | -22.2% |
 | Agri/mat | **66** | 45.8 | 41.2 | 52.4 | 4.4% | -4.4% |
