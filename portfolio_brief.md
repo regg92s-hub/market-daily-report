@@ -1,13 +1,13 @@
-## Ukentlig Portfolio-Brief - 22. December 2026
+## Ukentlig Portfolio-Brief - 23. December 2026
 
 ### Sektorscore
 
 | Sektor | Score | Signal | n |
 |---|---:|---|---:|
-| Crypto | 67.5 | Noytral | 2 |
+| Crypto | 68.0 | Noytral | 2 |
 | Edelmetaller | 56.9 | Noytral | 8 |
+| Aksjer | 54.7 | Avvent | 7 |
 | Rawarer | 54.2 | Avvent | 8 |
-| Aksjer | 54.1 | Avvent | 7 |
 | Tech | 45.0 | Avvent | 3 |
 
 ### Lavrisiko entry
@@ -23,11 +23,11 @@ _Trend OK men ikke ideal entry._
 | Instrument | Score | D-RSI | W-RSI | M-RSI | Dist 3yr | Dist 36W |
 |---|---:|---:|---:|---:|---:|---:|
 | Robotics/AI | **70** | 54.6 | 43.3 | 44.9 | -5.3% | -11.0% |
-| ETH | **69** | 50.4 | 35.1 | 41.6 | -43.4% | -23.7% |
+| ETH | **69** | 49.8 | 34.8 | 41.5 | -43.7% | -24.1% |
 | Agri/mat | **68** | 33.5 | 36.6 | 49.2 | 1.6% | -6.7% |
 | EM Currencies | **67** | 45.5 | 41.8 | 60.1 | 6.6% | -1.7% |
+| BTC | **67** | 43.7 | 30.3 | 38.7 | -39.6% | -30.5% |
 | Platina | **66** | 43.4 | 33.8 | 44.3 | -3.3% | -21.3% |
-| BTC | **66** | 44.6 | 30.7 | 38.8 | -39.2% | -30.0% |
 | 20yr UST | **64** | 44.8 | 47.0 | 44.7 | -3.3% | -1.5% |
 | High Yield | **63** | 57.3 | 47.8 | 63.0 | 5.4% | -0.7% |
 | Gull | **60** | 39.9 | 35.8 | 47.5 | 5.3% | -13.9% |
@@ -54,9 +54,9 @@ _Stretched eller svak momentum._
 | Junior gull | **53** | 45.4 | 43.0 | 50.9 | 22.2% | -14.5% |
 | Uranium ETF | **53** | 48.3 | 34.4 | 43.2 | -15.1% | -26.8% |
 | DXY | **51** | 44.9 | 61.8 | 68.6 | 8.8% | 3.9% |
+| STOXX Europe 600 | **50** | 43.9 | 50.2 | 67.3 | 17.7% | 0.3% |
 | Energy | **50** | 52.3 | 51.1 | 61.4 | 30.6% | 2.5% |
 | Solv miners | **50** | 45.1 | 42.0 | 50.5 | 22.4% | -16.6% |
-| STOXX Europe 600 | **46** | 54.5 | 55.0 | 71.2 | 20.1% | 2.4% |
 | Semiconductors | **45** | 49.6 | 44.4 | 54.8 | 38.4% | -16.9% |
 | Olje (WTI) | **42** | 55.3 | 52.7 | 61.2 | 57.3% | 4.1% |
 
