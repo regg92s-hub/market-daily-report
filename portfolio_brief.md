@@ -1,10 +1,10 @@
-## Ukentlig Portfolio-Brief - 25. December 2026
+## Ukentlig Portfolio-Brief - 26. December 2026
 
 ### Sektorscore
 
 | Sektor | Score | Signal | n |
 |---|---:|---|---:|
-| Crypto | 67.5 | Noytral | 2 |
+| Crypto | 67.0 | Noytral | 2 |
 | Edelmetaller | 56.2 | Noytral | 8 |
 | Rawarer | 54.5 | Avvent | 8 |
 | Aksjer | 52.7 | Avvent | 7 |
@@ -23,11 +23,11 @@ _Trend OK men ikke ideal entry._
 | Instrument | Score | D-RSI | W-RSI | M-RSI | Dist 3yr | Dist 36W |
 |---|---:|---:|---:|---:|---:|---:|
 | Robotics/AI | **70** | 58.4 | 45.3 | 46.2 | -3.5% | -9.4% |
-| ETH | **70** | 54.2 | 36.8 | 41.9 | -41.8% | -21.6% |
+| ETH | **69** | 53.6 | 36.5 | 41.9 | -42.0% | -22.0% |
 | Agri/mat | **68** | 39.5 | 37.9 | 50.2 | 2.4% | -6.0% |
 | EM Currencies | **66** | 51.9 | 45.4 | 61.6 | 7.2% | -1.2% |
 | 20yr UST | **65** | 43.0 | 46.2 | 44.4 | -3.6% | -1.8% |
-| BTC | **65** | 49.7 | 33.0 | 39.3 | -37.1% | -27.7% |
+| BTC | **65** | 49.5 | 32.8 | 39.3 | -37.2% | -27.8% |
 | High Yield | **62** | 63.6 | 50.9 | 64.0 | 5.8% | -0.4% |
 | Platina | **62** | 53.0 | 38.5 | 46.3 | 1.5% | -17.5% |
 | Gull | **60** | 42.5 | 36.5 | 48.0 | 6.2% | -13.2% |
