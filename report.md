@@ -1,4 +1,4 @@
-# Daglig rapport – 2026-12-29T03:06:27.588669+01:00
+# Daglig rapport – 2026-12-29T23:52:54.482803+01:00
 
 ## Manglet/feilet
 
@@ -6,36 +6,36 @@
 
 | Ticker | Navn | Kategori | Dist36WMA | Dist36MMA | M-RSI14 |
 |---|---|---|---:|---:|---:|
-| TLT | 20yr UST | 0. Renter & Valuta | % | % | 44.37 | 
-| HYG | High Yield | 0. Renter & Valuta | % | % | 63.98 | 
-| UUP | DXY | 0. Renter & Valuta | % | % | 68.61 | 
-| FXE | EUR/USD | 0. Renter & Valuta | % | % | 40.45 | 
-| CEW | EM Currencies | 0. Renter & Valuta | % | % | 51.12 | 
-| SPY | S&P 500 | 1. Aksjer | % | % | 67.85 | 
-| QQQ | Nasdaq-100 | 1. Aksjer | % | % | 60.35 | 
-| IWM | Russell 2000 | 1. Aksjer | % | % | 57.74 | 
-| ACWI | ACWI | 1. Aksjer | % | % | 65.53 | 
-| EXSA | STOXX Europe 600 | 1. Aksjer | % | % | 72.95 | 
-| EEM | MSCI EM | 1. Aksjer | % | % | 53.86 | 
-| VNQ | Housing US | 1. Aksjer | % | % | 61.21 | 
-| SOXX | Semiconductors | 2. Tech & Halvledere | % | % | 55.08 | 
-| HACK | Cybersecurity | 2. Tech & Halvledere | % | % | 88.14 | 
-| BOTZ | Robotics/AI | 2. Tech & Halvledere | % | % | 46.2 | 
-| DBC | Commodity bred | 3. Råvarer | % | % | 55.96 | 
-| USO | Olje (WTI) | 3. Råvarer | % | % | 59.46 | 
-| UNG | Naturgass | 3. Råvarer | % | % | 40.32 | 
-| COPX | Kobber miners | 3. Råvarer | % | % | 48.21 | 
-| XME | Metals/Mining | 3. Råvarer | % | % | 49.62 | 
-| XLE | Energy | 3. Råvarer | % | % | 62.08 | 
-| DBA | Agri/mat | 3. Råvarer | % | % | 50.18 | 
-| GLD | Gull | 4. Edelmetaller | % | % | 48.01 | 
-| SLV | Solv | 4. Edelmetaller | % | % | 43.88 | 
-| GDX | Gull miners | 4. Edelmetaller | % | % | 54.0 | 
-| GDXJ | Junior gull | 4. Edelmetaller | % | % | 51.5 | 
-| SIL | Solv miners | 4. Edelmetaller | % | % | 51.09 | 
-| SILJ | Junior solv | 4. Edelmetaller | % | % | 49.24 | 
-| PPLT | Platina | 4. Edelmetaller | % | % | 46.33 | 
-| PALL | Palladium | 4. Edelmetaller | % | % | 39.32 | 
-| URA | Uranium ETF | 5. Uranium & Energiomstilling | % | % | 43.87 | 
-| BTC | BTC | 6. Crypto | % | % | 38.88 | 
-| ETHA | ETH | 6. Crypto | % | % | 41.67 | 
+| TLT | 20yr UST | 0. Renter & Valuta | % | % | 44.05 | 
+| HYG | High Yield | 0. Renter & Valuta | % | % | 63.64 | 
+| UUP | DXY | 0. Renter & Valuta | % | % | 70.87 | 
+| FXE | EUR/USD | 0. Renter & Valuta | % | % | 39.16 | 
+| CEW | EM Currencies | 0. Renter & Valuta | % | % | 60.45 | 
+| SPY | S&P 500 | 1. Aksjer | % | % | 67.3 | 
+| QQQ | Nasdaq-100 | 1. Aksjer | % | % | 59.71 | 
+| IWM | Russell 2000 | 1. Aksjer | % | % | 57.06 | 
+| ACWI | ACWI | 1. Aksjer | % | % | 64.78 | 
+| EXSA | STOXX Europe 600 | 1. Aksjer | % | % | 72.8 | 
+| EEM | MSCI EM | 1. Aksjer | % | % | 53.26 | 
+| VNQ | Housing US | 1. Aksjer | % | % | 60.66 | 
+| SOXX | Semiconductors | 2. Tech & Halvledere | % | % | 54.66 | 
+| HACK | Cybersecurity | 2. Tech & Halvledere | % | % | 88.59 | 
+| BOTZ | Robotics/AI | 2. Tech & Halvledere | % | % | 45.04 | 
+| DBC | Commodity bred | 3. Råvarer | % | % | 54.6 | 
+| USO | Olje (WTI) | 3. Råvarer | % | % | 58.44 | 
+| UNG | Naturgass | 3. Råvarer | % | % | 38.21 | 
+| COPX | Kobber miners | 3. Råvarer | % | % | 47.47 | 
+| XME | Metals/Mining | 3. Råvarer | % | % | 49.77 | 
+| XLE | Energy | 3. Råvarer | % | % | 62.93 | 
+| DBA | Agri/mat | 3. Råvarer | % | % | 48.6 | 
+| GLD | Gull | 4. Edelmetaller | % | % | 46.55 | 
+| SLV | Solv | 4. Edelmetaller | % | % | 43.15 | 
+| GDX | Gull miners | 4. Edelmetaller | % | % | 52.72 | 
+| GDXJ | Junior gull | 4. Edelmetaller | % | % | 50.18 | 
+| SIL | Solv miners | 4. Edelmetaller | % | % | 50.05 | 
+| SILJ | Junior solv | 4. Edelmetaller | % | % | 47.56 | 
+| PPLT | Platina | 4. Edelmetaller | % | % | 46.26 | 
+| PALL | Palladium | 4. Edelmetaller | % | % | 38.85 | 
+| URA | Uranium ETF | 5. Uranium & Energiomstilling | % | % | 43.34 | 
+| BTC | BTC | 6. Crypto | % | % | 38.65 | 
+| ETHA | ETH | 6. Crypto | % | % | 41.42 | 
