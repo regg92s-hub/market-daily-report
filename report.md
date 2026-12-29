@@ -1,4 +1,4 @@
-# Daglig rapport – 2026-12-27T23:41:12.920960+01:00
+# Daglig rapport – 2026-12-29T02:18:01.464394+01:00
 
 ## Manglet/feilet
 
@@ -15,7 +15,7 @@
 | QQQ | Nasdaq-100 | 1. Aksjer | % | % | 60.35 | 
 | IWM | Russell 2000 | 1. Aksjer | % | % | 57.74 | 
 | ACWI | ACWI | 1. Aksjer | % | % | 65.53 | 
-| EXSA | STOXX Europe 600 | 1. Aksjer | % | % | 72.14 | 
+| EXSA | STOXX Europe 600 | 1. Aksjer | % | % | 72.95 | 
 | EEM | MSCI EM | 1. Aksjer | % | % | 53.86 | 
 | VNQ | Housing US | 1. Aksjer | % | % | 61.21 | 
 | SOXX | Semiconductors | 2. Tech & Halvledere | % | % | 55.08 | 
@@ -37,5 +37,5 @@
 | PPLT | Platina | 4. Edelmetaller | % | % | 46.33 | 
 | PALL | Palladium | 4. Edelmetaller | % | % | 39.32 | 
 | URA | Uranium ETF | 5. Uranium & Energiomstilling | % | % | 43.87 | 
-| BTC | BTC | 6. Crypto | % | % | 39.09 | 
-| ETHA | ETH | 6. Crypto | % | % | 41.77 | 
+| BTC | BTC | 6. Crypto | % | % | 38.97 | 
+| ETHA | ETH | 6. Crypto | % | % | 41.74 | 

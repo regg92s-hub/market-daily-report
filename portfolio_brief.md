@@ -1,4 +1,4 @@
-## Ukentlig Portfolio-Brief - 27. December 2026
+## Ukentlig Portfolio-Brief - 29. December 2026
 
 ### Sektorscore
 
@@ -7,7 +7,7 @@
 | Crypto | 66.5 | Noytral | 2 |
 | Edelmetaller | 56.2 | Noytral | 8 |
 | Rawarer | 54.5 | Avvent | 8 |
-| Aksjer | 52.7 | Avvent | 7 |
+| Aksjer | 52.4 | Avvent | 7 |
 | Tech | 44.3 | Avvent | 3 |
 
 ### Lavrisiko entry
@@ -24,10 +24,10 @@ _Trend OK men ikke ideal entry._
 |---|---:|---:|---:|---:|---:|---:|
 | Robotics/AI | **70** | 58.4 | 45.3 | 46.2 | -3.5% | -9.4% |
 | Agri/mat | **68** | 39.5 | 37.9 | 50.2 | 2.4% | -6.0% |
-| ETH | **68** | 52.5 | 36.2 | 41.8 | -42.4% | -21.8% |
+| ETH | **68** | 52.2 | 36.1 | 41.7 | -42.5% | -22.0% |
 | EM Currencies | **66** | 51.9 | 45.4 | 61.6 | 7.2% | -1.2% |
 | 20yr UST | **65** | 43.0 | 46.2 | 44.4 | -3.6% | -1.8% |
-| BTC | **65** | 48.1 | 32.4 | 39.1 | -37.9% | -27.8% |
+| BTC | **65** | 47.1 | 32.1 | 39.0 | -38.4% | -28.3% |
 | High Yield | **62** | 63.6 | 50.9 | 64.0 | 5.8% | -0.4% |
 | Platina | **62** | 53.0 | 38.5 | 46.3 | 1.5% | -17.5% |
 | Gull | **60** | 42.5 | 36.5 | 48.0 | 6.2% | -13.2% |
@@ -57,8 +57,8 @@ _Stretched eller svak momentum._
 | Housing US | **50** | 68.4 | 59.7 | 61.2 | 14.0% | 3.9% |
 | Energy | **49** | 54.9 | 52.1 | 62.1 | 32.0% | 3.5% |
 | Olje (WTI) | **45** | 46.8 | 49.2 | 59.5 | 50.2% | -0.5% |
-| STOXX Europe 600 | **44** | 58.0 | 56.8 | 72.1 | 21.2% | 3.4% |
 | Semiconductors | **44** | 50.3 | 44.8 | 55.1 | 39.5% | -16.2% |
+| STOXX Europe 600 | **42** | 61.6 | 58.4 | 72.9 | 21.9% | 4.0% |
 
 ### Unnga/trim
 _Overbought, under MA, eller ingen bekreftelse._
